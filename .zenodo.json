@@ -1,0 +1,26 @@
+{
+  "title": "SCC Rheological Properties Predictor",
+  "description": "A Streamlit application for predicting the Bingham rheological parameters (yield stress and plastic viscosity) of self-compacting concrete from three standard fresh-state workability tests using genetic algorithm-optimised CatBoost models.",
+  "license": "MIT",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Hedidi, H."
+    },
+    {
+      "name": "Naadia, T."
+    }
+  ],
+  "keywords": [
+    "Self-compacting concrete",
+    "SCC",
+    "Rheology",
+    "Yield stress",
+    "Plastic viscosity",
+    "CatBoost",
+    "Genetic algorithm",
+    "Machine learning",
+    "Streamlit",
+    "Civil engineering"
+  ]
+}
