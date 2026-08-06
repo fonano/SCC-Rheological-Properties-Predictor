@@ -94,6 +94,3 @@ https://doi.org/10.5281/zenodo.XXXXXXX
 
 MIT. See LICENSE.
 
-# License
-
-MIT. See LICENSE.
