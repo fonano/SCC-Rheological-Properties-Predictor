@@ -87,7 +87,7 @@ Fresh SCC is thixotropic and both parameters evolve between batching and casting
 
 ```
 Hedidi, H.; Naadia, T. SCC-Rheological-Properties-Predictor (v1.1). Zenodo, 2026.
-https://doi.org/10.5281/zenodo.XXXXXXX
+https://doi.org/10.5281/zenodo.21829311
 ```
 
 # License
