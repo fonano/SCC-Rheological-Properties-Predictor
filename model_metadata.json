@@ -1,0 +1,48 @@
+{
+  "features": [
+    "Slump flow (cm)",
+    "V-Funnel flow (s)",
+    "L-Box ratio"
+  ],
+  "targets": {
+    "Yield stress (Pa)": {
+      "file": "yield_stress_model.cbm",
+      "r2_test": 0.9649058688912868,
+      "rmse": 3.749707748554251,
+      "mae": 2.4699334955283243,
+      "cv_mean": 0.9360385491382482,
+      "cv_std": 0.0741872955532632,
+      "range": [
+        0.2,
+        98.6
+      ]
+    },
+    "Viscosity (Pa s)": {
+      "file": "viscosity_model.cbm",
+      "r2_test": 0.9113323679059742,
+      "rmse": 19.284443889121484,
+      "mae": 12.778303505473874,
+      "cv_mean": 0.8492185344744454,
+      "cv_std": 0.09360628222917029,
+      "range": [
+        6.3,
+        296.3
+      ]
+    }
+  },
+  "n_records": 298,
+  "ranges": {
+    "Slump flow (cm)": [
+      52.0,
+      88.0
+    ],
+    "V-Funnel flow (s)": [
+      3.0,
+      60.0
+    ],
+    "L-Box ratio": [
+      0.29,
+      1.01
+    ]
+  }
+}
