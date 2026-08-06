@@ -17,7 +17,7 @@ The hosted application sleeps after 12 hours without traffic. If you land on a s
 # Run it locally
 
 ```bash
-git clone https://github.com/fonano/SCC-Rheological-Properties-Predictor
+git clone https://github.com/hedidi-hanane/SCC-Rheological-Properties-Predictor
 cd SCC-Rheological-Properties-Predictor
 python -m pip install -r requirements.txt
 python -m streamlit run app.py
