@@ -95,12 +95,8 @@ They were trained on mixtures compiled from published experimental campaigns, so
 
 
 # Citation
-
-```
-Hedidi, H.; Naadia, T. SCC Rheological Properties Predictor (v1.1). Zenodo, 2026.
-https://doi.org/10.5281/zenodo.21829311
-```
-
+Hedidi, H.; Naadia, T. SCC Rheological Properties Predictor (v1.2). Zenodo, 2026.
+DOI: https://doi.org/10.5281/zenodo.21850186
 # License
 
 MIT. See LICENSE.
