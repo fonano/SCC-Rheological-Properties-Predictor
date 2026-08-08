@@ -69,19 +69,30 @@ model_metadata.json       Training ranges and performance figures
 requirements.txt          Pinned dependencies
 assets/                   Interface images
 training/                 Training scripts for all models
-
+SCC RHEOLOGICAL PROPERTIES CALCULATOR.xlsx| Offline Excel calculator implementing the symbolic regression equations 
 
 Models are stored in the native CatBoost binary format rather than through Python object serialisation so they load across library versions and carry no executable payload
+# Online Calculator
 
+An online spreadsheet calculator implementing the proposed symbolic regression equations is available here:
+
+[Online SCC Rheological Calculator](https://docs.google.com/spreadsheets/d/1V9aeyiKEZWCM3JTMjPd1Re_gn4MUDOLCu1PX0YlPR1Y/edit?usp=sharing)
+
+The online calculator allows users to enter the standard fresh-state test results and obtain estimates of yield stress and plastic viscosity directly in a web browser.
+
+# Offline Calculator
+
+The Microsoft Excel calculator can be downloaded from this repository:
+
+[SCC Rheological Properties Calculator – Excel](./SCC%20RHEOLOGICAL%20PROPERTIES%20CALCULATOR.xlsx)
+
+The offline calculator implements the proposed symbolic regression equations and can be used without an Internet connection.
 # Limitations
 
 The models estimate rheological parameters from workability indices. They do not measure them and cannot replace rheometry where a contractual value is required.
 
 They were trained on mixtures compiled from published experimental campaigns, so their applicability is bounded by the compositions represented in that database. 
 
-The models consume only acceptance-test outputs, not mixture proportions. They therefore cannot distinguish two mixtures with identical indices and different compositions, and they cannot say how to correct a failing batch beyond the direction indicated by the acceptance plot.
-
-Fresh SCC is thixotropic and both parameters evolve between batching and casting. All records are treated as instantaneous measurements.
 
 # Citation
 
