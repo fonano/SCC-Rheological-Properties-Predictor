@@ -76,7 +76,7 @@ Models are stored in the native CatBoost binary format rather than through Pytho
 
 An online spreadsheet calculator implementing the proposed symbolic regression equations is available here:
 
-[Online SCC Rheological Calculator](https://docs.google.com/spreadsheets/d/1V9aeyiKEZWCM3JTMjPd1Re_gn4MUDOLCu1PX0YlPR1Y/edit?usp=sharing)
+[SCC RHEOLOGICAL PROPERTIES CALCULATOR](https://docs.google.com/spreadsheets/d/1V9aeyiKEZWCM3JTMjPd1Re_gn4MUDOLCu1PX0YlPR1Y/edit?usp=sharing)
 
 The online calculator allows users to enter the standard fresh-state test results and obtain estimates of yield stress and plastic viscosity directly in a web browser.
 
@@ -96,7 +96,7 @@ They were trained on mixtures compiled from published experimental campaigns, so
 
 # Citation
 Hedidi, H.; Naadia, T. SCC Rheological Properties Predictor (v1.2). Zenodo, 2026.
-DOI: https://doi.org/10.5281/zenodo.21850186
+DOI: [https://doi.org/10.5281/zenodo.21850186]
 # License
 
 MIT. See LICENSE.
